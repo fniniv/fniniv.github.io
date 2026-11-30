@@ -10,7 +10,43 @@
 <atom:link href="https://fniniv.github.io/en/blog.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.9.30</generator>
-<lastBuildDate>Sat, 21 Nov 2026 07:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 07:00:00 GMT</lastBuildDate>
+<item>
+  <title>Income inequality has become emissions inequality too</title>
+  <dc:creator>Federico Ninivaggi</dc:creator>
+  <link>https://fniniv.github.io/blog/posts/2026-11-29-income-inequality-has-become-emissions-inequality-too/</link>
+  <description><![CDATA[ 
+
+
+
+
+<style>:root{--tema:#1F6F78;--tema-fg:#F4EEDF;--tema-acc:#F2B544;--tema-ink:#1F6F78;--tinta:#E4E8E0;}</style>
+<article class="brief-carta" style="--fig-bg:#1F6F78;--fig-fg:#F4EEDF;--fig-acc:#F2B544"><header class="brief-testa"><p class="testata-num">Nº 30 · brief · Nov 29, 2026</p><h1 class="apertura-titolo">Income inequality has become emissions inequality too</h1><p class="tag-riga"><a class="tag-argomento" href="../../../en/blog.html#category=Jobs and income">Jobs and income</a><a class="tag-argomento" href="../../../en/blog.html#category=Public policy">Public policy</a></p></header>
+<p>For Italy, the long-run series shows a close link between inequality in income and inequality in emissions, and points towards environmental policies that do not treat all citizens as equal emitters and equal contributors to pollution.</p>
+<p><img src="https://fniniv.github.io/blog/posts/2026-11-29-income-inequality-has-become-emissions-inequality-too/figure_1_equivalence.png" class="img-fluid" alt="Bar chart. One hundred bars, one for each hundredth of Italians from poorest to richest, show greenhouse gas emissions per person in 2019. The bars rise slowly from about 3 to about 29 tonnes; the last one, the richest 1%, reaches 61 tonnes. The first 18 bars share the colour of the last one, which is drawn as their sum: the emissions of the poorest 18%, about 11 million people, equal those of the richest 1%, about 600,000 people. Source: World Inequality Database, modelled estimates."></p>
+<p>The chart ranks Italians by income percentile, one hundred groups of equal size ordered from poorest to richest, and shows the average emissions per person in each group. The level of the richest 1% equals the combined emissions of the 18 poorest percentiles.</p>
+<p>In 1990 the richest 1% emitted as much as the poorest 14%. The gap widened until 2000 and has barely moved since. Over the same period the income of the richest 1%, relative to the average income, rose by two fifths and their relative emissions by slightly more than their income. The widening of the gap therefore comes mainly from growing income inequality.</p>
+<p>The poorest half of Italians cut their emissions after 2008, in the years between the financial crisis and the sovereign debt crisis. The richest 1% increased their emissions until 2006 and then cut them by a similar proportion.</p>
+<p>More than half of the emissions of the richest 1% come from investment, that is from the capital they own, while for lower income groups investment barely counts. Across Europe, between 1990 and 2015, the richest 10% emitted as much as the poorest half, according to evidence from Oxfam and the Stockholm Environment Institute.</p>
+<p>The findings for Italy and Europe call for a fresh look at the environmental policies that European countries and Italy have adopted. A uniform tax for everyone, on heating fuel for example, would take a larger share of the incomes of poor households than of rich ones, although poor households emit less and tend to be the group most exposed to climate change and to the harm done by pollution. A targeted tax on private flights or luxury cars would reach less than half of the emissions of the richest 1%. A policy aimed at the main source of pollution of the richest 1% should also look at the investments they make.</p>
+<p>Another route to fairer policies would be to introduce a price on emissions whose revenue goes back to citizens as an equal cheque for everyone. People who emit less than the average would receive more than they pay, while those who emit more would pay the difference. At a price of €100 per tonne, for example, the cheque would come to about €900 per person a year. A person in the poorest half would pay about €500, a person in the richest 1% about €6,100.</p>
+<p>The World Inequality Database figures used here are estimates, derived partly from the income and wealth of each group, so the link between income and emissions is in part an assumption built into the estimates. To study how income, consumption, pollution and wealth connect, household spending data collected by Istat, the Italian national statistics office, converted into greenhouse gases item by item, would help.</p>
+<p><em>Sources.</em> <a href="https://wid.world/">World Inequality Database</a>, carbon footprints by income group, Italy, 1990-2019. Oxfam and Stockholm Environment Institute, <a href="https://www.oxfam.org/en/research/confronting-carbon-inequality-european-union"><em>Confronting carbon inequality in the European Union</em></a>, 2020.</p>
+
+
+<footer class="brief-piede"><a class="testata-torna" href="../../../en/blog_brief.html">↩ back to Brief</a></footer></article>
+
+
+<div class="firma-post">
+<p>Federico Ninivaggi · November 29, 2026</p>
+</div>
+
+ ]]></description>
+  <category>Jobs and income</category>
+  <category>Public policy</category>
+  <guid>https://fniniv.github.io/blog/posts/2026-11-29-income-inequality-has-become-emissions-inequality-too/</guid>
+  <pubDate>Sun, 29 Nov 2026 07:00:00 GMT</pubDate>
+</item>
 <item>
   <title>The Rodman-Cantore connection at Washington Spirit</title>
   <dc:creator>Federico Ninivaggi</dc:creator>

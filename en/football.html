@@ -34,6 +34,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-listing/list.min.js"></script>
+<script src="../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
@@ -71,6 +73,35 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Ricerca"
   }
 }</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-post-calcio .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-date','listing-title','listing-description','listing-reading-time',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-post-calcio'] = new List('listing-post-calcio', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  </script>
 
 
 <link rel="stylesheet" href="../styles.css">
@@ -119,8 +150,8 @@ ul.task-list li input[type="checkbox"] {
  <span class="dropdown-text">Football</span></a>
   </li>  
         <li>
-    <a class="dropdown-item" href="../en/blog.html">
- <span class="dropdown-text">Blog</span></a>
+    <a class="dropdown-item" href="https://datieterritori.github.io/en/">
+ <span class="dropdown-text">Dati e territori</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="../en/cv.html">
@@ -128,11 +159,6 @@ ul.task-list li input[type="checkbox"] {
   </li>  
     </ul>
   </li>
-  <li class="nav-item compact">
-    <a class="nav-link" href="../blog/index.xml"> <i class="bi bi-rss" role="img">
-</i> 
-<span class="menu-text"></span></a>
-  </li>  
 </ul>
           <div class="quarto-navbar-tools">
 </div>
@@ -220,6 +246,123 @@ data and match analysis
 <p><a href="../en/football_wsl.html">The graphics</a></p>
 </details>
 </div>
+</section>
+<section id="post" class="level2">
+<h2 class="anchored" data-anchor-id="post">Post</h2>
+<div id="listing-post-calcio" class="quarto-listing quarto-listing-container-default">
+<div class="list quarto-listing-default">
+<div class="quarto-post image-right" data-index="0" data-categories="Rm9vdGJhbGw=" data-listing-date-sort="1795244400000" data-listing-file-modified-sort="1795284120364" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="581">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../blog/posts/2026-11-17-sofia-cantore-and-the-trinity-rodman-pass/index.html" class="no-external">The Rodman-Cantore connection at Washington Spirit</a>
+</h3>
+<div class="delink listing-description"><a href="../blog/posts/2026-11-17-sofia-cantore-and-the-trinity-rodman-pass/index.html" class="no-external">
+<p>In 2026 Rodman has set up ten Washington goals, and Cantore scored five: the most productive pair in the 2026 NWSL.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="../blog/posts/2026-11-17-sofia-cantore-and-the-trinity-rodman-pass/index.html" class="no-external">
+<div class="listing-date">
+21 nov 2026
+</div>
+<div class="listing-reading-time">3 minuti</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="1" data-categories="Rm9vdGJhbGw=" data-listing-date-sort="1795244400000" data-listing-file-modified-sort="1795284120589" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="700">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../blog/posts/2026-11-21-bethune-and-santos-two-ways-to-play-the-no-10/index.html" class="no-external">Bethune and Santos: two ways to play the No.&nbsp;10</a>
+</h3>
+<div class="delink listing-description"><a href="../blog/posts/2026-11-21-bethune-and-santos-two-ways-to-play-the-no-10/index.html" class="no-external">
+<p>In 2026 no NWSL attacking midfielder set up a bigger share of shots on the fast break than Santos and Bethune. With the ball, Santos keeps it moving and Bethune carries it and plays forward.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="../blog/posts/2026-11-21-bethune-and-santos-two-ways-to-play-the-no-10/index.html" class="no-external">
+<div class="listing-date">
+21 nov 2026
+</div>
+<div class="listing-reading-time">4 minuti</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="2" data-categories="Rm9vdGJhbGw=" data-listing-date-sort="1794985200000" data-listing-file-modified-sort="1795205432429" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="9" data-listing-word-count-sort="1694">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../blog/posts/2026-11-18-ac-boise-s-points-matched-its-chances-among-league-one-s-bes/index.html" class="no-external">AC Boise’s points matched its chances, among League One’s best</a>
+</h3>
+<div class="delink listing-description"><a href="../blog/posts/2026-11-18-ac-boise-s-points-matched-its-chances-among-league-one-s-bes/index.html" class="no-external">
+<p>Athletic Club Boise’s first League One season, read through public shot data: chances among the league’s best, points to match, a stronger second half, and a final lost late at Charlotte.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="../blog/posts/2026-11-18-ac-boise-s-points-matched-its-chances-among-league-one-s-bes/index.html" class="no-external">
+<div class="listing-date">
+18 nov 2026
+</div>
+<div class="listing-reading-time">9 minuti</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="3" data-categories="Rm9vdGJhbGw=" data-listing-date-sort="1794898800000" data-listing-file-modified-sort="1795233079348" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="762">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../blog/posts/2026-11-17-the-nwsl-final-the-best-team-on-the-break-against-the-hardes/index.html" class="no-external">Best on the break meets hardest to break in the NWSL final</a>
+</h3>
+<div class="delink listing-description"><a href="../blog/posts/2026-11-17-the-nwsl-final-the-best-team-on-the-break-against-the-hardes/index.html" class="no-external">
+<p>Saturday brings together the team that creates most on the fast break and the one that allows the fewest fast-break shots.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="../blog/posts/2026-11-17-the-nwsl-final-the-best-team-on-the-break-against-the-hardes/index.html" class="no-external">
+<div class="listing-date">
+17 nov 2026
+</div>
+<div class="listing-reading-time">4 minuti</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="4" data-categories="Rm9vdGJhbGw=" data-listing-date-sort="1794812400000" data-listing-file-modified-sort="1795211356195" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="391">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../blog/posts/2026-11-16-daniela-arques-london-city-s-passing-hub/index.html" class="no-external">Daniela Arques, London City’s passing hub</a>
+</h3>
+<div class="delink listing-description"><a href="../blog/posts/2026-11-16-daniela-arques-london-city-s-passing-hub/index.html" class="no-external">
+<p>Where she plays, how she passes and how she compares with the WSL’s central midfielders, in three graphics.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="../blog/posts/2026-11-16-daniela-arques-london-city-s-passing-hub/index.html" class="no-external">
+<div class="listing-date">
+16 nov 2026
+</div>
+<div class="listing-reading-time">2 minuti</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="5" data-categories="Rm9vdGJhbGw=" data-listing-date-sort="1794812400000" data-listing-file-modified-sort="1795211356196" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="282">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../blog/posts/2026-11-16-frida-maanum-s-match-against-london-city/index.html" class="no-external">Frida Maanum’s match against London City</a>
+</h3>
+<div class="delink listing-description"><a href="../blog/posts/2026-11-16-frida-maanum-s-match-against-london-city/index.html" class="no-external">
+<p>Her touches, passes, ball wins and shots in the 1-1 draw of 15 November 2026, on one graphic.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="../blog/posts/2026-11-16-frida-maanum-s-match-against-london-city/index.html" class="no-external">
+<div class="listing-date">
+16 nov 2026
+</div>
+<div class="listing-reading-time">2 minuti</div>
+</a>
+</div>
+</div>
+</div>
+<div class="listing-no-matching d-none">Nessun risultato</div>
+</div>
+
 
 
 </section>
@@ -381,7 +524,7 @@ data and match analysis
 
   <div class="fig-dentro">
 
-    <a class="fig-fronte" href="../blog/index.html">
+    <a class="fig-fronte" href="https://datieterritori.github.io/">
 
       <span class="fig-num">Nº 04</span>
 
@@ -397,7 +540,7 @@ data and match analysis
 
       <span class="fig-nome">Blog</span>
 
-      <span class="fig-sotto">grafici, long read e video</span>
+      <span class="fig-sotto">Dati e territori</span>
 
     </a>
 
@@ -405,11 +548,11 @@ data and match analysis
 
       <span class="fig-num">Nº 04 · Blog</span>
 
-      <dl><div><dt>post</dt><dd>15</dd></div></dl>
+      <dl><div><dt>post</dt><dd>10</dd></div></dl>
 
       <p class="fig-ruolo"><b>Ruolo:</b> ala, punta dritto al lettore</p>
 
-      <a href="../blog/index.html" tabindex="-1">Apri →</a>
+      <a href="https://datieterritori.github.io/" tabindex="-1">Apri →</a>
 
     </div>
 
@@ -637,7 +780,7 @@ data and match analysis
 
   <div class="fig-dentro">
 
-    <a class="fig-fronte" href="../en/blog.html">
+    <a class="fig-fronte" href="https://datieterritori.github.io/en/">
 
       <span class="fig-num">Nº 04</span>
 
@@ -653,7 +796,7 @@ data and match analysis
 
       <span class="fig-nome">Blog</span>
 
-      <span class="fig-sotto">charts, long reads and videos</span>
+      <span class="fig-sotto">Dati e territori</span>
 
     </a>
 
@@ -661,11 +804,11 @@ data and match analysis
 
       <span class="fig-num">Nº 04 · Blog</span>
 
-      <dl><div><dt>posts</dt><dd>25</dd></div></dl>
+      <dl><div><dt>posts</dt><dd>14</dd></div></dl>
 
       <p class="fig-ruolo"><b>Role:</b> winger, runs straight at the reader</p>
 
-      <a href="../en/blog.html" tabindex="-1">Open →</a>
+      <a href="https://datieterritori.github.io/en/" tabindex="-1">Open →</a>
 
     </div>
 
@@ -839,9 +982,9 @@ data and match analysis
 
   if (document.documentElement.lang !== 'en') return;
 
-  var a = document.getElementById('nav-menu-english'); if (!a) return;
+  var a = document.getElementById('nav-menu-english') || document.querySelector('.navbar a.nav-link[href$="en/index.html"], .navbar a.nav-link[href="./index.html"]'); if (!a) return;
 
-  var mappa = {"/en/": "/index.html", "/en/research.html": "/ricerca.html", "/en/football.html": "/calcio.html", "/en/football_wsl.html": "/calcio.html", "/en/blog.html": "/blog/index.html", "/en/cv.html": "/cv.html", "/en/places.html": "/territori.html", "/en/wellbeing.html": "/benessere.html", "/en/finance.html": "/finanza.html", "/en/ai.html": "/ai.html", "/en/policy-evaluation.html": "/valutazione.html", "/en/consulting.html": "/consulenze.html", "/en/football_minutes.html": "/calcio.html", "/en/projects.html": "/progetti.html", "/en/tools.html": "/strumenti.html", "/en/blog_calcio.html": "/blog/calcio.html", "/en/blog_grafici.html": "/blog/grafici.html", "/en/blog_video.html": "/blog/video.html", "/en/blog_brief.html": "/blog/brief.html", "/en/blog_long.html": "/blog/long.html", "/en/ai_ai-corsi.html": "/ai/ai-corsi.html", "/en/ai_ai-contenuti.html": "/ai/ai-contenuti.html", "/en/ai_ai-video.html": "/ai/ai-video.html", "/en/projects_progetti-preventivatore.html": "/progetti/progetti-preventivatore.html", "/blog/posts/2026-10-06-the-markets-new-heavyweight-borrower/": "/blog/posts/2026-10-06-il-nuovo-grande-debitore-dei-mercati/", "/blog/posts/2026-11-14-smaller-us-cities-and-planned-ai-power/": "/blog/index.html", "/blog/posts/2026-11-16-daniela-arques-london-city-s-passing-hub/": "/blog/index.html", "/blog/posts/2026-11-16-frida-maanum-s-match-against-london-city/": "/blog/index.html", "/blog/posts/2026-11-17-sofia-cantore-and-the-trinity-rodman-pass/": "/blog/index.html", "/blog/posts/2026-11-17-the-nwsl-final-the-best-team-on-the-break-against-the-hardes/": "/blog/posts/2026-11-17-kansas-city-vive-di-contropiede-washington-ne-concede-meno-d/", "/blog/posts/2026-11-17-when-a-public-guarantee-is-voided-the-working-paper-in-a-vid/": "/blog/posts/2026-11-17-quando-la-garanzia-pubblica-decade-il-working-paper-in-un-vi/", "/blog/posts/2026-11-18-ac-boise-s-points-matched-its-chances-among-league-one-s-bes/": "/blog/posts/2026-11-18-ac-boise-ha-raccolto-i-punti-che-le-sue-occasioni-valevano/", "/blog/posts/2026-11-21-bethune-and-santos-two-ways-to-play-the-no-10/": "/blog/index.html", "/blog/posts/2026-11-29-income-inequality-has-become-emissions-inequality-too/": "/blog/posts/2026-11-29-la-disuguaglianza-dei-redditi-e-diventata-anche-la-disuguagl/"};
+  var mappa = {"/en/": "/index.html", "/en/research.html": "/ricerca.html", "/en/football.html": "/calcio.html", "/en/football_wsl.html": "/calcio.html", "/en/cv.html": "/cv.html", "/en/places.html": "/territori.html", "/en/wellbeing.html": "/benessere.html", "/en/finance.html": "/finanza.html", "/en/ai.html": "/ai.html", "/en/policy-evaluation.html": "/valutazione.html", "/en/consulting.html": "/consulenze.html", "/en/football_minutes.html": "/calcio.html", "/en/projects.html": "/progetti.html", "/en/tools.html": "/strumenti.html", "/en/ai_ai-corsi.html": "/ai/ai-corsi.html", "/en/ai_ai-contenuti.html": "/ai/ai-contenuti.html", "/en/ai_ai-video.html": "/ai/ai-video.html", "/en/projects_progetti-preventivatore.html": "/progetti/progetti-preventivatore.html", "/blog/posts/2026-11-16-daniela-arques-london-city-s-passing-hub/": "/calcio.html", "/blog/posts/2026-11-16-frida-maanum-s-match-against-london-city/": "/calcio.html", "/blog/posts/2026-11-17-sofia-cantore-and-the-trinity-rodman-pass/": "/calcio.html", "/blog/posts/2026-11-17-the-nwsl-final-the-best-team-on-the-break-against-the-hardes/": "/blog/posts/2026-11-17-kansas-city-vive-di-contropiede-washington-ne-concede-meno-d/", "/blog/posts/2026-11-18-ac-boise-s-points-matched-its-chances-among-league-one-s-bes/": "/blog/posts/2026-11-18-ac-boise-ha-raccolto-i-punti-che-le-sue-occasioni-valevano/", "/blog/posts/2026-11-21-bethune-and-santos-two-ways-to-play-the-no-10/": "/calcio.html"};
 
   var p = location.pathname.replace(/index\.html$/, '');
 
@@ -1276,12 +1419,6 @@ data and match analysis
     <li class="nav-item compact">
     <a class="nav-link" href="https://www.linkedin.com/in/federico-ninivaggi">
       <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
-</i> 
-    </a>
-  </li>  
-    <li class="nav-item compact">
-    <a class="nav-link" href="../blog/index.xml">
-      <i class="bi bi-rss" role="img" aria-label="RSS">
 </i> 
     </a>
   </li>  
